@@ -1,0 +1,1 @@
+Italy is a country in southern Europe. In the Marciume Cerebrale mission, Italy's government gets corrupted by Tung Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur and other Italian brainrot. BEAN's goal in Italy is to overthrow the brainrotted government.
