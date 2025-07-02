@@ -14,7 +14,6 @@ Rome
 The Power of Christ  
 The Power of Satan  
 The Teleporter  
-The Vatican  
 Tung Sahur  
 Tung Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur  
 Tung Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur (1st form)  
