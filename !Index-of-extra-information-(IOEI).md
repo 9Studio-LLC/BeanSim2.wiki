@@ -18,6 +18,3 @@ Tung Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur (2nd form)
 ## R
 République Française  
 Rome
-## V
-Vatican City  
-Vaticanus
