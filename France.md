@@ -9,7 +9,7 @@ France is a playable character and enemy. He is a playable character if you go t
 * MDEF: 999.
 * AGI: 25.
 * LUK: 634.
-* Skills: None.
+* Skills: None.  
 **As an enemy**
 * HP: 1.
 * MP: 1.
