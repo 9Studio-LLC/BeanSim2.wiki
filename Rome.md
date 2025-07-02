@@ -1,0 +1,1 @@
+Rome is the capital of Italy. Rome, Italy is the only location available in the Marciume Cerebrale mission wherein Italy's government gets corrupted by Tung Tung Tung Tung Tung Tung Tung Tung Tung Tung Sahur and other Italian brainrot and BEAN's goal in Italy is to overthrow the brainrotted government.
